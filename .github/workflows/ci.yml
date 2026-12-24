@@ -47,6 +47,15 @@ jobs:
           if grep -rIE --exclude-dir=node_modules --exclude-dir=.git --exclude=package-lock.json -e '-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----' -e 'AKIA[0-9A-Z]{16}' .; then
             echo "Possível segredo no repositório"; exit 1
           fi
+      # As ferramentas precisam ser da mesma versão do banco (16, igual ao docker-compose). O servidor do GitHub passou a
+      # trazer versões mais novas, e o pg_dump novo grava um comando (transaction_timeout) que o 16 não conhece.
+      - name: Ferramentas do PostgreSQL 16
+        run: |
+          sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-16
+          echo /usr/lib/postgresql/16/bin >> "$GITHUB_PATH"
+          /usr/lib/postgresql/16/bin/pg_dump --version
       - name: Drill de backup/restore
         run: |
           npm run seed
