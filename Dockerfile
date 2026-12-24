@@ -16,7 +16,13 @@ RUN npx tsc --noEmit && npx tsc --noEmit -p web && npx vite build
 
 # ---- 3) imagem final
 FROM node:22-bookworm-slim AS runtime
-RUN apt-get update && apt-get install -y --no-install-recommends postgresql-client bash tini && rm -rf /var/lib/apt/lists/*
+# As ferramentas do banco precisam ser da mesma versão dele (16, igual ao docker-compose): o Debian traz a 15, e o pg_dump 15
+# se recusa a copiar um banco 16. O openssl é usado por scripts/backup-encrypted.sh para cifrar.
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates postgresql-common bash tini openssl \
+  && /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y \
+  && apt-get install -y --no-install-recommends postgresql-client-16 \
+  && rm -rf /var/lib/apt/lists/* \
+  && pg_dump --version | grep -q ' 16\.' && openssl version
 WORKDIR /app
 ENV NODE_ENV=development HOME=/home/node
 # tsx executa o TypeScript do servidor (sem etapa de compilação do back); por isso as dependências vêm inteiras.
