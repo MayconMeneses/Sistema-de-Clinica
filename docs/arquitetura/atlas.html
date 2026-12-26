@@ -1,0 +1,194 @@
+<!doctype html>
+<!-- MM Code Atlas, por MM System Creator · https://github.com/MayconMeneses/mm-code-atlas -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arquitetura: Clínica One</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%2220%2013%201040%201040%22%20role%3D%22img%22%20aria-label%3D%22MM%20Code%20Atlas%22%3E%3Cmask%20id%3D%22corte%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221080%22%20height%3D%221066%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M0%200h1080v1066H0z%22%2F%3E%3Cpath%20d%3D%22M268%20684C385%20692%20462%20612%20540%20533S690%20383%20802%20383%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%2246%22%2F%3E%3Ccircle%20cx%3D%22268%22%20cy%3D%22684%22%20r%3D%2242%22%2F%3E%3Ccircle%20cx%3D%22802%22%20cy%3D%22383%22%20r%3D%2242%22%2F%3E%3C%2Fmask%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cg%20stroke-width%3D%2218%22%3E%3Cpath%20stroke%3D%22%2378B8F0%22%20d%3D%22M688.5%20174.5L712.2%20117.3M814.4%20258.6L858.2%20214.8M862.6%20317.4L914.2%20283M920.5%20457.3L981.4%20445.2M903%20533L1026%20533M898.5%20681.5L955.7%20705.2M814.4%20807.4L858.2%20851.2M688.5%20891.5L712.2%20948.7M391.5%20891.5L367.8%20948.7M265.6%20807.4L221.8%20851.2M181.5%20681.5L124.3%20705.2M177%20533L54%20533M159.5%20457.3L98.6%20445.2M217.4%20317.4L165.8%20283M265.6%20258.6L221.8%20214.8M391.5%20174.5L367.8%20117.3%22%2F%3E%3Cpath%20stroke%3D%22%236FE3B4%22%20d%3D%22M540%20170L540%2047M615.7%20152.5L627.8%2091.6M755.6%20210.4L790%20158.8M898.5%20384.5L955.7%20360.8M920.5%20608.7L981.4%20620.8M862.6%20748.6L914.2%20783M755.6%20855.6L790%20907.2M615.7%20913.5L627.8%20974.4M540%20896L540%201019M464.3%20913.5L452.2%20974.4M324.4%20855.6L290%20907.2M217.4%20748.6L165.8%20783M159.5%20608.7L98.6%20620.8M181.5%20384.5L124.3%20360.8M324.4%20210.4L290%20158.8M464.3%20152.5L452.2%2091.6%22%2F%3E%3C%2Fg%3E%3Cg%20stroke-width%3D%2211%22%20stroke-linejoin%3D%22round%22%20mask%3D%22url(%23corte)%22%3E%3Cpath%20stroke%3D%22%2378B8F0%22%20d%3D%22M241.1%20440A313%20313%200%200%201%20540%20220A313%20313%200%200%201%20829.9%20415M834.1%20640A313%20313%200%200%201%20540%20846A313%20313%200%200%201%20251.8%20655M540%20220A376%20376%200%200%200%20540%20846M540%20220A376%20376%200%200%201%20540%20846%22%2F%3E%3Cpath%20stroke%3D%22%236FE3B4%22%20d%3D%22M241.1%20440A313%20313%200%200%200%20251.8%20655M829.9%20415A313%20313%200%200%201%20834.1%20640M227%20533C238%20472%20285%20434%20345%20434C425%20434%20480%20486%20540%20542S665%20660%20735%20660C795%20660%20844%20612%20853%20533M853%20533C842%20472%20795%20433%20735%20433C695%20433%20665%20445%20635%20468M227%20533C230%20575%20246%20606%20272%20632%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23F2AB4B%22%20stroke-width%3D%2228%22%20d%3D%22M268%20684C385%20692%20462%20612%20540%20533S690%20383%20802%20383%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23F2AB4B%22%20d%3D%22M236%20684a32%2032%200%201%200%2064%200a32%2032%200%201%200-64%200M770%20383a32%2032%200%201%200%2064%200a32%2032%200%201%200-64%200%22%2F%3E%3C%2Fsvg%3E">
+<style>
+:root{color-scheme:dark;--fundo:#03080d;--texto:#dcebe9;--fraco:#8fa6a8;--linha:#1c2f35;--verde:#6fe3b4}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;overflow:hidden;background:radial-gradient(circle at 42% 48%,#0a1f22,var(--fundo) 62%);color:var(--texto);font:15px/1.45 system-ui,"Segoe UI",sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+header{position:fixed;left:24px;top:18px;max-width:215px;pointer-events:none}
+h1{font-size:20px;margin:0;font-weight:650}
+header p{margin:2px 0 0;color:var(--fraco);font-size:13px}
+aside{position:fixed;right:24px;top:18px;bottom:18px;width:310px;display:flex;flex-direction:column;gap:12px;pointer-events:none}
+aside>*{pointer-events:auto}
+.linha{display:flex;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;color:var(--texto);background:#0b181d;border:1px solid var(--linha);border-radius:8px;min-height:44px;padding:0 13px;cursor:pointer}
+button:hover,select:hover{border-color:#3d5c63}
+button[aria-pressed=true]{border-color:var(--verde);color:var(--verde)}
+:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+select{flex:1;min-width:0}
+#ficha{background:#07131af2;border:1px solid var(--linha);border-radius:10px;padding:14px 16px;overflow:auto;flex:0 0 auto;max-height:46dvh}
+#ficha h2{margin:2px 0 6px;font-size:18px}
+#ficha p{margin:0 0 8px}
+#ficha code{font:12px/1.4 ui-monospace,Consolas,monospace;color:var(--fraco);overflow-wrap:anywhere}
+.quem{font-size:13px;font-weight:600}
+[hidden]{display:none!important}
+#passos{list-style:none;scrollbar-width:thin;scrollbar-color:#2a4349 transparent;margin:0;padding:0;overflow:auto;min-height:0;flex:0 1 auto;border-left:1px solid var(--linha)}
+#passos button{width:100%;text-align:left;border:0;background:none;border-radius:0;min-height:34px;padding:0 12px;color:var(--fraco);border-left:2px solid transparent}
+#passos button[aria-current=step]{color:var(--texto);border-left-color:var(--tom,var(--verde))}
+footer{position:fixed;left:24px;bottom:16px;color:var(--fraco);font-size:12.5px;max-width:215px;pointer-events:none}
+.cor{display:inline-block;width:14px;height:4px;border-radius:2px;margin:0 5px 3px 0;vertical-align:middle}
+footer span{display:block}
+footer .nota{margin-top:6px}
+footer a{display:flex;align-items:center;gap:9px;margin-top:10px;color:var(--texto);pointer-events:auto}
+@media(max-width:820px){
+ header{left:16px;top:12px;max-width:none}h1{font-size:18px}
+ aside{left:12px;right:12px;top:auto;bottom:12px;width:auto;gap:8px}
+ #passos,#legenda{display:none}footer{left:16px;top:58px;bottom:auto}footer a{margin:0;font-size:12px}footer img{width:26px;height:26px}#ficha{height:158px;padding:10px 14px}.linha button{flex:1 1 auto;padding:0 9px}#idioma{flex:0 0 auto;min-width:48px}
+}
+</style>
+</head>
+<body>
+<canvas id="c" role="img"></canvas>
+<header><h1 id="titulo"></h1><p id="resumo"></p></header>
+<aside>
+ <div class="linha"><button id="tocar"></button><button id="antes">‹</button><button id="depois">›</button><button id="esfera" aria-pressed="false"></button></div>
+ <div class="linha"><select id="modulo"></select><button id="idioma"></button></div>
+ <section id="ficha" aria-live="polite"></section>
+ <ol id="passos"></ol>
+</aside>
+<footer><div id="legenda"></div><a id="assinatura" href="https://github.com/MayconMeneses/mm-code-atlas" target="_blank" rel="noopener" hidden><img alt="" width="34" height="34"><span></span></a></footer>
+<script>
+const D={"titulo":{"pt-BR":"Arquitetura: Clínica One","en":"Architecture: Clínica One"},"idioma":"pt-BR","assinatura":true,"textos":{"pt-BR":{"sigla":"English","trocar":"English: ver esta página em inglês","titulo":"Atlas do projeto","outros":"Outros","raiz":"Raiz do projeto","resumo":"{arquivos} arquivos e {ligacoes} ligações lidas do código","pausar":"Pausar caminho","tocar":"Tocar caminho","pausarVolta":"Pausar passeio","tocarVolta":"Passear pelos módulos","antes":"Anterior","depois":"Próximo","esfera":"Esfera 3D","escolher":"Ver um módulo…","voltar":"Visão geral","tamanho":"Arquivos: {arquivos}. Linhas: {linhas}.","usa":"Usa: {lista}.","usado":"É usado por: {lista}.","nenhum":"nenhum outro módulo","legenda":"Cada traço é um arquivo; quanto mais alto, mais linhas. As curvas finas mostram quem usa quem. Arraste para girar.","semLigacoes":"Sem ligações nesta versão: {lista}.","descricao":"Atlas dos arquivos do projeto e das ligações entre eles. O painel ao lado traz as mesmas informações em texto.","assinatura":"Feito com MM Code Atlas, por MM System Creator"},"en":{"sigla":"Português","trocar":"Português: view this page in Portuguese","titulo":"Project atlas","outros":"Others","raiz":"Project root","resumo":"{arquivos} files and {ligacoes} links read from the code","pausar":"Pause path","tocar":"Play path","pausarVolta":"Pause tour","tocarVolta":"Tour the modules","antes":"Previous","depois":"Next","esfera":"3D sphere","escolher":"Pick a module…","voltar":"Overview","tamanho":"Files: {arquivos}. Lines: {linhas}.","usa":"Uses: {lista}.","usado":"Used by: {lista}.","nenhum":"no other module","legenda":"Each bar is a file; taller means more lines. Thin curves show who uses whom. Drag to rotate.","semLigacoes":"No links in this version for: {lista}.","descricao":"Atlas of the project files and the links between them. The side panel has the same information as text.","assinatura":"Made with MM Code Atlas by MM System Creator"}},"grupos":{"telas":{"nome":{"pt-BR":"Telas","en":"Screens"},"cor":"#78b8f0"},"servidor":{"nome":{"pt-BR":"Servidor","en":"Server"},"cor":"#6fe3b4"},"regras":{"nome":{"pt-BR":"Regras de negócio","en":"Business rules"},"cor":"#a48ee8"},"dados":{"nome":{"pt-BR":"Dados","en":"Data"},"cor":"#f2ab4b"},"testes":{"nome":{"pt-BR":"Testes","en":"Tests"},"cor":"#e58aa5"},"apoio":{"nome":{"pt-BR":"Ferramentas","en":"Tools"},"cor":"#9fb0c4"}},"quem":{},"mods":[{"n":{"pt-BR":"Páginas","en":"Pages"},"g":"telas"},{"n":{"pt-BR":"Base da tela","en":"Client base"},"g":"telas"},{"n":{"pt-BR":"Rotas","en":"Routes"},"g":"servidor"},{"n":{"pt-BR":"Servidor","en":"Server"},"g":"servidor"},{"n":{"pt-BR":"Acesso","en":"Authentication"},"g":"servidor"},{"n":{"pt-BR":"Tarefas de fundo","en":"Background jobs"},"g":"servidor"},{"n":{"pt-BR":"Módulos da clínica","en":"Clinic modules"},"g":"regras"},{"n":{"pt-BR":"Integrações","en":"Integrations"},"g":"regras"},{"n":{"pt-BR":"Banco de dados","en":"Database"},"g":"dados"},{"n":{"pt-BR":"Migrações","en":"Migrations"},"g":"dados"},{"n":{"pt-BR":"Testes","en":"Tests"},"g":"testes"},{"n":{"pt-BR":"Operação","en":"Operations"},"g":"apoio"}],"files":[["web/src/pages/Agenda.tsx",0,316],["web/src/pages/AgendaViews.tsx",0,83],["web/src/pages/ClinicShell.tsx",0,152],["web/src/pages/Crm.tsx",0,222],["web/src/pages/Dashboard.tsx",0,39],["web/src/pages/Documents.tsx",0,104],["web/src/pages/Finance.tsx",0,501],["web/src/pages/FormFill.tsx",0,79],["web/src/pages/FormsStaff.tsx",0,198],["web/src/pages/Images.tsx",0,153],["web/src/pages/Inventory.tsx",0,300],["web/src/pages/Login.tsx",0,57],["web/src/pages/Master.tsx",0,391],["web/src/pages/MasterBilling.tsx",0,203],["web/src/pages/MasterOperators.tsx",0,92],["web/src/pages/Messages.tsx",0,80],["web/src/pages/Mfa.tsx",0,62],["web/src/pages/Odontogram.tsx",0,223],["web/src/pages/OnlinePayments.tsx",0,224],["web/src/pages/PasswordRecovery.tsx",0,81],["web/src/pages/PatientAdmin.tsx",0,242],["web/src/pages/Patients.tsx",0,339],["web/src/pages/Portal.tsx",0,216],["web/src/pages/PortalBooking.tsx",0,51],["web/src/pages/PortalStaff.tsx",0,135],["web/src/pages/ProcedureKits.tsx",0,99],["web/src/pages/Purchasing.tsx",0,253],["web/src/pages/Quotes.tsx",0,172],["web/src/pages/Receipt.tsx",0,31],["web/src/pages/Reception.tsx",0,110],["web/src/pages/Reports.tsx",0,181],["web/src/pages/Settings.tsx",0,164],["web/src/pages/Subscription.tsx",0,109],["web/src/pages/Team.tsx",0,201],["web/src/pages/UnitPick.tsx",0,17],["web/src/App.tsx",1,38],["web/src/api.ts",1,62],["web/src/format.ts",1,40],["web/src/main.tsx",1,12],["web/src/telemetry.ts",1,19],["web/src/ui.tsx",1,154],["web/src/updater.ts",1,29],["web/src/useMfa.ts",1,10],["src/server/routes/appointments.ts",2,247],["src/server/routes/auth.ts",2,239],["src/server/routes/billing.ts",2,169],["src/server/routes/cash.ts",2,191],["src/server/routes/commissions.ts",2,150],["src/server/routes/communications.ts",2,42],["src/server/routes/crm.ts",2,190],["src/server/routes/dental-quotes.ts",2,176],["src/server/routes/dental.ts",2,126],["src/server/routes/documents.ts",2,135],["src/server/routes/finance.ts",2,110],["src/server/routes/forms.ts",2,183],["src/server/routes/inventory.ts",2,454],["src/server/routes/master.ts",2,320],["src/server/routes/notes.ts",2,80],["src/server/routes/patient-admin.ts",2,191],["src/server/routes/patients.ts",2,84],["src/server/routes/payables.ts",2,116],["src/server/routes/payments.ts",2,193],["src/server/routes/portal-booking.ts",2,45],["src/server/routes/portal.ts",2,350],["src/server/routes/purchasing.ts",2,203],["src/server/routes/reports.ts",2,212],["src/server/routes/schedule.ts",2,185],["src/server/routes/team.ts",2,128],["src/server/routes/telemetry.ts",2,29],["src/server/routes/webhooks.ts",2,91],["src/server/app.ts",3,147],["src/server/config.ts",3,68],["src/server/context.ts",3,224],["src/server/crypto.ts",3,60],["src/server/db.ts",3,8],["src/server/http.ts",3,69],["src/server/limits.ts",3,34],["src/server/main.ts",3,25],["src/server/scope-policy.ts",3,94],["src/server/scope.ts",3,90],["src/server/auth/master-rbac.ts",4,64],["src/server/auth/mfa.ts",4,23],["src/server/auth/password.ts",4,45],["src/server/auth/rate-limit.ts",4,34],["src/server/auth/rbac.ts",4,61],["src/server/auth/totp.ts",4,58],["src/worker/main.ts",5,65],["src/worker/outbox.ts",5,52],["src/worker/receipts.ts",5,45],["src/modules/billing/billing.ts",6,84],["src/modules/billing/job.ts",6,30],["src/modules/booking/slots.ts",6,63],["src/modules/communications/enqueue.ts",6,61],["src/modules/communications/handler.ts",6,105],["src/modules/communications/templates.ts",6,31],["src/modules/entitlements/load.ts",6,22],["src/modules/entitlements/resolve.ts",6,52],["src/modules/finance/receipt.ts",6,10],["src/modules/forms/schema.ts",6,94],["src/modules/patients/family.ts",6,38],["src/modules/payments/service.ts",6,132],["src/integrations/alerts/telegram.ts",7,83],["src/integrations/catalog.ts",7,78],["src/integrations/http.ts",7,40],["src/integrations/nfse.ts",7,50],["src/integrations/payments/mercadopago.ts",7,113],["src/integrations/payments/sandbox.ts",7,50],["src/integrations/payments/types.ts",7,56],["src/integrations/payments/webhook.ts",7,27],["src/integrations/providers.ts",7,66],["src/integrations/registry.ts",7,33],["src/integrations/sandbox.ts",7,28],["src/integrations/signature.ts",7,56],["src/integrations/storage.ts",7,43],["src/integrations/types.ts",7,26],["src/integrations/webhooks.ts",7,47],["src/db/tenant.ts",8,30],["migrations/0001_foundation.sql",9,190],["migrations/0002_seed_catalog.sql",9,44],["migrations/0003_app_core.sql",9,210],["migrations/0004_security_hardening.sql",9,26],["migrations/0005_dental.sql",9,74],["migrations/0006_integrations.sql",9,116],["migrations/0007_agenda_reception.sql",9,116],["migrations/0008_patients_privacy.sql",9,144],["migrations/0009_cash_desk.sql",9,152],["migrations/0010_dental_quotes.sql",9,125],["migrations/0011_more_roles.sql",9,6],["migrations/0012_inventory.sql",9,83],["migrations/0013_crm.sql",9,83],["migrations/0014_payments.sql",9,100],["migrations/0015_ops_alerts.sql",9,10],["migrations/0016_cash_adjustments.sql",9,40],["migrations/0017_inventory_lots.sql",9,52],["migrations/0018_payables.sql",9,59],["migrations/0019_commissions.sql",9,84],["migrations/0020_user_units.sql",9,19],["migrations/0021_inventory_counts.sql",9,79],["migrations/0022_purchasing.sql",9,141],["migrations/0023_payments_partial_refund.sql",9,75],["migrations/0024_payment_installments.sql",9,5],["migrations/0025_procedure_supplies.sql",9,49],["migrations/0026_patient_documents.sql",9,51],["migrations/0027_password_resets.sql",9,37],["migrations/0028_patient_portal.sql",9,80],["migrations/0029_clinical_images.sql",9,29],["migrations/0030_forms_triage.sql",9,114],["migrations/0031_platform_billing_support.sql",9,121],["migrations/0032_platform_roles.sql",9,5],["migrations/0033_unit_scope.sql",9,10],["migrations/0034_portal_booking.sql",9,35],["tests/alerts.test.ts",10,227],["tests/api-helpers.ts",10,60],["tests/api.test.ts",10,512],["tests/auth-hardening.test.ts",10,82],["tests/billing.test.ts",10,182],["tests/cash.test.ts",10,263],["tests/commissions.test.ts",10,109],["tests/crm.test.ts",10,169],["tests/cross-tenant-sweep.test.ts",10,87],["tests/dental-quotes.test.ts",10,153],["tests/documents.test.ts",10,153],["tests/entitlements.unit.test.ts",10,48],["tests/env.ts",10,5],["tests/forms.test.ts",10,158],["tests/fuzz-routes.test.ts",10,53],["tests/global-setup.ts",10,17],["tests/helpers.ts",10,22],["tests/integrations-catalog.test.ts",10,76],["tests/integrations.test.ts",10,490],["tests/inventory-counts.test.ts",10,116],["tests/inventory-lots.test.ts",10,107],["tests/inventory-roles.test.ts",10,140],["tests/key-rotation.test.ts",10,83],["tests/master-mfa-demo.test.ts",10,47],["tests/master-roles.test.ts",10,103],["tests/password-reset.test.ts",10,97],["tests/patients-admin.test.ts",10,288],["tests/payables.test.ts",10,92],["tests/payments.test.ts",10,446],["tests/pentest.test.ts",10,277],["tests/pentest2.test.ts",10,167],["tests/portal-booking.test.ts",10,160],["tests/portal.test.ts",10,233],["tests/procedure-supplies.test.ts",10,100],["tests/purchasing.test.ts",10,145],["tests/reports.test.ts",10,175],["tests/route-matrix.test.ts",10,64],["tests/schedule.test.ts",10,331],["tests/security-regressions.test.ts",10,73],["tests/tenant-isolation.test.ts",10,249],["tests/unit-scope-data.test.ts",10,181],["tests/unit-scope.test.ts",10,162],["tests/worker-resilience.test.ts",10,13],["scripts/backup-encrypted.sh",11,74],["scripts/backup-restore-drill.sh",11,83],["scripts/dev-db-setup.sh",11,31],["scripts/docker-entrypoint.sh",11,39],["scripts/e2e-smoke.ts",11,1086],["scripts/encrypt-secret.ts",11,10],["scripts/migrate.ts",11,53],["scripts/readme-shots.ts",11,58],["scripts/rotate-key.ts",11,15],["scripts/seed-demo.ts",11,125],["scripts/totp.ts",11,19],["src/ops/alerts.ts",11,210],["src/ops/rotate-key.ts",11,58],["src/ops/telegram-bot.ts",11,140],["vite.config.ts",11,10],["vitest.config.ts",11,12]],"links":[[0,1],[0,36],[0,37],[0,40],[1,37],[1,40],[2,0],[2,3],[2,4],[2,6],[2,10],[2,16],[2,21],[2,28],[2,29],[2,30],[2,33],[2,36],[2,37],[2,40],[3,34],[3,36],[3,37],[3,40],[4,36],[4,37],[4,40],[5,36],[5,37],[5,40],[6,36],[6,37],[6,40],[7,40],[8,7],[8,36],[8,37],[8,40],[9,36],[9,40],[10,25],[10,26],[10,34],[10,36],[10,37],[10,40],[11,36],[11,40],[11,42],[12,11],[12,13],[12,14],[12,36],[12,37],[12,40],[12,42],[13,36],[13,37],[13,40],[13,42],[14,36],[14,40],[14,42],[15,36],[15,37],[15,40],[16,36],[16,40],[17,27],[17,36],[17,37],[17,40],[18,36],[18,37],[18,40],[19,36],[19,40],[20,0],[20,36],[20,37],[20,40],[21,5],[21,8],[21,9],[21,15],[21,17],[21,18],[21,20],[21,24],[21,36],[21,37],[21,40],[22,7],[22,23],[22,36],[22,37],[22,40],[23,36],[23,37],[23,40],[24,36],[24,37],[24,40],[25,36],[25,40],[26,36],[26,37],[26,40],[27,36],[27,37],[27,40],[28,36],[28,37],[28,40],[29,8],[29,24],[29,36],[29,37],[29,40],[30,36],[30,37],[30,40],[31,36],[31,37],[31,40],[32,36],[32,37],[32,40],[33,8],[33,18],[33,20],[33,24],[33,31],[33,32],[33,36],[33,37],[33,40],[34,36],[34,40],[35,2],[35,11],[35,12],[35,19],[35,22],[35,36],[35,40],[38,35],[38,39],[38,41],[42,36],[43,72],[43,75],[43,79],[43,84],[43,92],[43,99],[44,71],[44,72],[44,73],[44,74],[44,75],[44,79],[44,81],[44,82],[44,83],[44,84],[44,85],[44,89],[44,93],[44,116],[45,56],[45,72],[45,75],[45,76],[45,89],[45,205],[46,53],[46,72],[46,75],[46,79],[46,99],[47,72],[47,75],[48,72],[48,75],[48,99],[49,43],[49,72],[49,75],[49,79],[49,84],[49,99],[50,72],[50,75],[50,99],[51,55],[51,72],[51,75],[51,99],[52,72],[52,75],[52,76],[52,84],[52,99],[53,72],[53,75],[53,97],[53,99],[54,72],[54,75],[54,79],[54,84],[54,98],[54,99],[55,72],[55,75],[55,79],[56,71],[56,72],[56,73],[56,74],[56,75],[56,80],[56,81],[56,82],[56,83],[56,85],[56,96],[56,110],[56,205],[57,72],[57,75],[57,99],[58,72],[58,75],[58,84],[58,99],[59,72],[59,75],[59,76],[59,79],[59,84],[59,99],[60,72],[60,75],[61,71],[61,72],[61,73],[61,75],[61,79],[61,99],[61,100],[61,106],[61,107],[62,72],[62,75],[62,91],[63,52],[63,71],[63,72],[63,74],[63,75],[63,79],[63,83],[63,84],[63,91],[63,92],[63,98],[63,99],[63,116],[64,55],[64,72],[64,75],[65,72],[65,75],[65,79],[65,84],[66,43],[66,72],[66,75],[66,79],[66,99],[67,72],[67,75],[67,76],[67,79],[67,82],[67,84],[68,205],[69,71],[69,74],[69,75],[69,88],[69,100],[69,108],[69,114],[69,115],[69,116],[70,43],[70,44],[70,45],[70,46],[70,47],[70,48],[70,49],[70,50],[70,51],[70,52],[70,53],[70,54],[70,55],[70,56],[70,57],[70,58],[70,59],[70,60],[70,61],[70,62],[70,63],[70,64],[70,65],[70,66],[70,67],[70,68],[70,69],[70,71],[70,74],[70,75],[70,205],[71,73],[72,71],[72,74],[72,75],[72,78],[72,80],[72,84],[72,95],[72,116],[73,71],[74,71],[75,205],[76,75],[77,70],[77,71],[77,74],[77,86],[77,90],[77,205],[78,72],[78,75],[78,79],[79,72],[79,75],[81,73],[81,85],[83,73],[86,74],[86,87],[86,88],[86,205],[86,207],[87,93],[90,89],[90,205],[92,114],[93,71],[93,73],[93,94],[93,110],[93,114],[93,116],[95,96],[97,75],[98,75],[99,75],[99,79],[100,71],[100,73],[100,75],[100,97],[100,99],[100,105],[100,106],[100,107],[101,114],[102,71],[103,114],[104,114],[105,103],[105,107],[105,114],[106,107],[106,114],[107,114],[109,71],[109,103],[109,114],[110,102],[110,109],[110,111],[110,114],[111,114],[112,114],[151,70],[151,72],[151,74],[151,101],[151,114],[151,152],[151,205],[151,207],[152,73],[152,74],[152,82],[152,85],[153,70],[153,73],[153,74],[153,82],[153,85],[153,152],[153,167],[154,70],[154,74],[154,82],[154,85],[154,116],[154,152],[155,70],[155,74],[155,89],[155,152],[156,70],[156,74],[156,116],[156,152],[157,70],[157,74],[157,116],[157,152],[158,70],[158,74],[158,116],[158,152],[159,70],[159,72],[159,74],[159,116],[159,152],[160,70],[160,74],[160,116],[160,152],[161,70],[161,74],[161,116],[161,152],[162,96],[164,70],[164,74],[164,98],[164,152],[165,70],[165,72],[165,74],[165,152],[166,163],[166,200],[167,163],[168,70],[168,74],[168,102],[168,104],[168,110],[168,112],[168,114],[168,152],[169,70],[169,74],[169,87],[169,88],[169,92],[169,93],[169,103],[169,109],[169,110],[169,111],[169,113],[169,114],[169,116],[169,152],[170,70],[170,74],[170,116],[170,152],[171,70],[171,74],[171,116],[171,152],[172,70],[172,74],[172,116],[172,152],[173,70],[173,71],[173,73],[173,74],[173,116],[173,152],[173,206],[174,70],[174,73],[174,74],[174,82],[174,85],[174,152],[175,70],[175,72],[175,74],[175,80],[175,152],[176,70],[176,74],[176,87],[176,111],[176,116],[176,152],[177,70],[177,74],[177,152],[178,60],[178,70],[178,74],[178,116],[178,152],[179,70],[179,74],[179,100],[179,105],[179,106],[179,108],[179,116],[179,152],[180,70],[180,74],[180,116],[180,152],[181,70],[181,72],[181,74],[181,78],[181,80],[181,152],[182,70],[182,74],[182,91],[182,116],[182,152],[183,70],[183,72],[183,74],[183,116],[183,152],[184,70],[184,74],[184,152],[185,70],[185,74],[185,116],[185,152],[186,65],[186,70],[186,74],[186,152],[187,70],[187,72],[187,74],[187,84],[187,152],[188,70],[188,74],[188,116],[188,152],[189,70],[189,71],[189,73],[189,74],[189,75],[189,152],[190,95],[190,116],[190,167],[191,70],[191,72],[191,74],[191,78],[191,84],[191,116],[191,152],[192,70],[192,74],[192,152],[193,86],[198,73],[198,85],[199,73],[202,74],[202,206],[203,73],[203,82],[203,85],[204,73],[204,85],[205,71],[205,101],[206,73],[206,116],[207,71],[207,101],[207,205]],"passos":[],"semLigacoes":["sh","sql"]};
+const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d'),TAU=Math.PI*2;
+// Um texto do projeto pode ser uma frase só ou uma por idioma: {"pt-BR": "...", "en": "..."}.
+let L=D.idioma,X=D.textos[L];const tr=v=>typeof v==='string'?v:v[L]||v['pt-BR']||v.en;
+const TEMA=D.passos.length>0,rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const COR=Object.fromEntries(Object.entries(D.grupos).map(([k,v])=>[k,rgb(v.cor)]));
+const num=n=>n.toLocaleString(L),frase=(t,v)=>t.replace(/\{(\w+)\}/g,(_,k)=>v[k]);
+// No desenho cabe só o fim do caminho; o painel mostra o nome inteiro.
+const curto=m=>{const n=tr(D.mods[m].n);return n.length>22&&n.includes('/')?'…/'+n.split('/').pop():n;};
+const cor=(k,a)=>`rgba(${COR[k]},${a})`,N=D.files.length,M=D.mods.length;
+const membros=D.mods.map((_,m)=>D.files.flatMap((f,i)=>f[1]===m?[i]:[]));
+const maxL=Math.max(...D.files.map(f=>f[2]));
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,cx=0,cy=0,R=0,zoom=1,girX=0,girY=0,alvoX=0,morf=0,alvoMorf=0,sel=-1,passo=0,prog=0,tocando=!calmo,salto=Math.max(1,Math.ceil(D.links.length/4000)),sobre=-1,arrasto=null,ocioso=0;
+const peso=membros.map(m=>Math.sqrt(m.length)+2),larg=peso.slice(),ini=[],fim=[],P=Array.from({length:N},()=>({}));
+const seta=new Set();
+
+// Áreas de texto da página: nome de módulo que cairia em cima delas não é desenhado (o painel lista todos).
+let ocupado=[];
+function tamanho(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+ const cel=W<=820,alto=$('resumo').getBoundingClientRect().bottom+22,baixo=document.querySelector('aside').getBoundingClientRect().top-6;cx=cel?W/2:(W-330)/2;cy=cel?(alto+baixo)/2:H/2+4;R=cel?Math.max(60,Math.min(W*.33,(baixo-alto)/2.95)):Math.min((W-330)*.29,H*.31);
+ ocupado=[...document.querySelectorAll('header>*,#legenda>*,footer>a')].map(e=>{const r=document.createRange();r.selectNodeContents(e);return r.getBoundingClientRect();}).filter(r=>r.width).map(r=>[r.left,r.top,r.width,r.height]);}
+addEventListener('resize',tamanho);tamanho();
+
+// Circulo (como um relogio) e esfera (cada modulo e um gomo): a mesma lista de arquivos em duas posicoes.
+function posicoes(){
+ const soma=peso.reduce((a,b)=>a+b,0),extra=sel<0?0:soma*Math.min(.45,membros[sel].length*.04);let t=0;
+ for(let m=0;m<M;m++){larg[m]+=((peso[m]+(m===sel?extra:0))-larg[m])*.12;t+=larg[m];}
+ let a=-Math.PI/2;const vao=.022;
+ for(let m=0;m<M;m++){const l=larg[m]/t*TAU;ini[m]=a+vao;fim[m]=a+l-vao;a+=l;
+  const q=membros[m],n=q.length;
+  q.forEach((i,k)=>{const u=(k+.5)/n,an=ini[m]+(fim[m]-ini[m])*u,lat=Math.asin(1.8*u-.9),lon=(ini[m]+fim[m])/2+((k%3)-1)*(fim[m]-ini[m])*.25;
+   const x=Math.cos(an)*(1-morf)+Math.cos(lat)*Math.cos(lon)*morf,y=Math.sin(an)*(1-morf)+Math.sin(lat)*morf,z=Math.cos(lat)*Math.sin(lon)*morf;
+   P[i].v=[x,y,z];});}
+}
+function proj(v,r=1){let[x,y,z]=v;x*=r;y*=r;z*=r;
+ const c=Math.cos(girY),s=Math.sin(girY);[x,z]=[x*c+z*s,z*c-x*s];
+ const d=Math.cos(girX),e=Math.sin(girX);[y,z]=[y*d-z*e,y*e+z*d];
+ const f=3.4/(3.4-z);return[cx+x*R*zoom*f,cy+y*R*zoom*f,z];}
+const meio=(a,b,k)=>a.map((q,i)=>(q+b[i])/2*k);
+const ponto=(a,c,b,t)=>a.map((q,i)=>(1-t)*(1-t)*q+2*t*(1-t)*c[i]+t*t*b[i]);
+function curva(a,b,k){const c=proj(meio(P[a].v,P[b].v,k)),p=proj(P[a].v),q=proj(P[b].v);g.beginPath();g.moveTo(p[0],p[1]);g.quadraticCurveTo(c[0],c[1],q[0],q[1]);g.stroke();}
+const noModo=()=>sel<0;
+
+function desenhar(){
+ g.clearRect(0,0,W,H);posicoes();
+ const emCaminho=noModo(),at=D.passos[passo],foco=sobre>=0?sobre:-1;seta.clear();
+ g.lineWidth=.7;
+ for(let n=0;n<D.links.length;n+=foco<0&&sel<0?salto:1){const[a,b]=D.links[n],ma=D.files[a][1],mb=D.files[b][1];let o;
+  if(foco>=0)o=a===foco||b===foco?.95:.03;else if(sel>=0)o=ma===sel||mb===sel?.42:.025;else o=.1;
+  if(o>.3){seta.add(a);seta.add(b);}
+  g.strokeStyle=cor(D.mods[mb].g,o);curva(a,b,.18+.5*morf);}
+ for(let i=0;i<N;i++){const[f,m,l]=D.files[i],k=D.mods[m].g,alto=.05+.24*Math.sqrt(l/maxL),v=P[i].v,p=proj(v,1.03),q=proj(v,1.03+alto),fundo=morf*(p[2]<0?.55:0);
+  let o=foco>=0?(i===foco||seta.has(i)?1:.2):sel>=0?(m===sel?1:seta.has(i)?.75:.16):.62;
+  g.strokeStyle=cor(k,o*(1-fundo));g.lineWidth=i===foco||m===sel?2.4:1.5;g.beginPath();g.moveTo(p[0],p[1]);g.lineTo(q[0],q[1]);g.stroke();P[i].t=q;}
+ g.font='12.5px system-ui,"Segoe UI",sans-serif';g.textBaseline='middle';
+ const usados=[...ocupado];
+ for(let m=0;m<M;m++){const k=D.mods[m].g,vivo=sel===m||(emCaminho&&TEMA&&D.files[at.i][1]===m),n=14;
+  if(morf<.98){g.beginPath();for(let s=0;s<=n;s++){const a=ini[m]+(fim[m]-ini[m])*s/n,p=proj([Math.cos(a),Math.sin(a),0],1.37);s?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);}
+   g.strokeStyle=cor(k,(vivo?1:.42)*(1-morf));g.lineWidth=vivo?4:1.6;g.stroke();}
+  const a=(ini[m]+fim[m])/2,p=proj([Math.cos(a),Math.sin(a)*(1-morf),Math.sin(a)*morf],1.45);
+  if(morf>.5&&p[2]<-.15&&!vivo)continue;
+  const cel=W<=820;if(cel&&!vivo)continue;
+  const esq=p[0]<cx-4,x=p[0],w=g.measureText(curto(m)).width,cxa=[esq?x-w:x,p[1]-8,w,16];
+  if(!vivo&&usados.some(u=>cxa[0]<u[0]+u[2]+6&&u[0]<cxa[0]+cxa[2]+6&&cxa[1]<u[1]+u[3]&&u[1]<cxa[1]+16))continue;usados.push(cxa);
+  g.textAlign=esq?'right':'left';g.fillStyle=vivo?'#fff':'rgba(190,208,210,.8)';
+  if(cel){const mw=Math.min(Math.max(x,w/2+8),W-w/2-8);g.textAlign='center';g.fillText(curto(m),mw,p[1]);}else g.fillText(curto(m),x,p[1]);}
+ if(emCaminho&&TEMA&&foco<0)caminho();
+ if(foco>=0){const t=P[foco].t,n=D.files[foco][0].split('/').pop(),w=g.measureText(n).width+16,x=Math.min(Math.max(t[0]+10,6),W-w-6);
+  g.fillStyle='#07131af5';g.strokeStyle='#3d5c63';g.lineWidth=1;g.beginPath();g.roundRect(x,t[1]-14,w,28,6);g.fill();g.stroke();g.fillStyle='#fff';g.textAlign='left';g.fillText(n,x+8,t[1]);}
+}
+// Arquivos vizinhos no circulo: a bolinha do passo entra um pouco para dentro, para os numeros nao se cobrirem.
+const FUNDO=D.passos.map((p,k)=>.85**D.passos.slice(0,k).filter(o=>D.files[o.i][1]===D.files[p.i][1]&&Math.abs(o.i-p.i)<7).length),base=s=>P[s.i].v.map(q=>q*FUNDO[D.passos.indexOf(s)]);
+function caminho(){
+ const C=s=>rgb(D.quem[s.q].cor);
+ const trecho=(a,b,ate)=>{const u=base(a),v=base(b),c=meio(u,v,.35+1.15*morf);g.beginPath();for(let s=0;s<=26;s++){const p=proj(ponto(u,c,v,ate*s/26));s?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);}return proj(ponto(u,c,v,ate));};
+ for(let s=1;s<=passo;s++){const a=D.passos[s-1],b=D.passos[s],ult=s===passo,k=C(b);const p=trecho(a,b,ult?Math.min(prog*1.6,1):1);
+  g.strokeStyle=`rgba(${k},.2)`;g.lineWidth=ult?9:5;g.stroke();g.strokeStyle=`rgba(${k},${ult?1:.7})`;g.lineWidth=ult?2.8:1.8;g.stroke();
+  if(ult&&prog<.63){g.fillStyle='#fff';g.beginPath();g.arc(p[0],p[1],5,0,TAU);g.fill();}}
+ for(let s=0;s<=passo;s++){const a=D.passos[s],chegou=s<passo||s===0||prog>=.62,p=proj(base(a)),k=C(a);if(!chegou)continue;
+  g.fillStyle='#03080d';g.strokeStyle=`rgb(${k})`;g.lineWidth=2;g.beginPath();g.arc(p[0],p[1],s===passo?11:9,0,TAU);g.fill();g.stroke();
+  g.fillStyle='#fff';g.textAlign='center';g.font='600 11px system-ui,"Segoe UI",sans-serif';g.fillText(s+1,p[0],p[1]+.5);}
+}
+
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!==undefined)e.textContent=x;if(c)e.className=c;return e;};
+const nomes=(m,ida)=>{const q={};for(const[a,b]of D.links){const x=D.files[ida?a:b][1],y=D.files[ida?b:a][1];if(x===m&&y!==m)q[y]=(q[y]||0)+1;}
+ return Object.entries(q).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([k,v])=>`${tr(D.mods[k].n)} (${v})`).join(', ')||X.nenhum;};
+const quem=(texto,cor)=>{const e=el('div',texto,'quem');e.style.color=cor;return e;};
+const resumo=()=>frase(X.resumo,{arquivos:num(N),ligacoes:num(D.links.length)});
+function ficha(){const f=$('ficha');
+ if(sel>=0){const q=membros[sel],g=D.grupos[D.mods[sel].g],linhas=q.reduce((a,i)=>a+D.files[i][2],0);
+  f.replaceChildren(quem(tr(g.nome),g.cor),el('h2',tr(D.mods[sel].n)),el('p',frase(X.tamanho,{arquivos:num(q.length),linhas:num(linhas)})),el('p',frase(X.usa,{lista:nomes(sel,true)})),el('p',frase(X.usado,{lista:nomes(sel,false)})));}
+ else if(TEMA){const s=D.passos[passo],r=D.quem[s.q];f.replaceChildren(quem(tr(r.nome),r.cor),el('h2',`${passo+1}. ${tr(s.t)}`),el('p',tr(s.d)),el('code',D.files[s.i][0]));}
+ else f.replaceChildren(el('h2',X.voltar),el('p',resumo()+'.'),el('p',X.legenda));
+ const atual=TEMA?(sel<0?passo:-1):sel;
+ [...$('passos').querySelectorAll('button')].forEach((b,i)=>i===atual?(b.setAttribute('aria-current','step'),b.scrollIntoView({block:'nearest'})):b.removeAttribute('aria-current'));
+ $('modulo').value=sel;$('tocar').textContent=TEMA?(tocando&&sel<0?X.pausar:X.tocar):(tocando?X.pausarVolta:X.tocarVolta);}
+const ir=(n,para)=>{sel=-1;passo=(n+D.passos.length)%D.passos.length;prog=calmo?1:0;if(para)tocando=false;ficha();};
+const modulo=m=>{sel=m;tocando=m<0&&tocando&&TEMA;ficha();};
+const andar=d=>TEMA?ir(passo+d,true):modulo(sel<0?(d>0?0:M-1):(sel+d+M)%M);
+$('tocar').onclick=()=>{if(TEMA&&sel>=0){sel=-1;tocando=true;}else tocando=!tocando;if(TEMA&&tocando&&passo===D.passos.length-1&&prog>=1)ir(0);prog=TEMA?prog:1;ficha();};
+$('antes').onclick=()=>andar(-1);$('depois').onclick=()=>andar(1);
+$('esfera').onclick=e=>{alvoMorf=alvoMorf?0:1;alvoX=alvoMorf?-.35:0;e.currentTarget.setAttribute('aria-pressed',!!alvoMorf);if(calmo)morf=alvoMorf;};
+$('modulo').onchange=e=>modulo(+e.target.value);
+// Tudo o que é texto fixo da página; roda de novo quando a pessoa troca o idioma.
+function rotulos(){const s=$('modulo'),opcao=(texto,valor)=>{const o=el('option',texto);o.value=valor;s.append(o);};
+ document.documentElement.lang=L;document.title=tr(D.titulo);$('titulo').textContent=tr(D.titulo);$('resumo').textContent=resumo();
+ s.replaceChildren();opcao(TEMA?X.escolher:X.voltar,-1);D.mods.forEach((m,i)=>opcao(tr(m.n),i));
+ $('passos').replaceChildren(...(TEMA?D.passos:D.mods).map((p,i)=>{const li=el('li'),b=el('button',TEMA?`${i+1}. ${tr(p.t)}`:tr(p.n));b.style.setProperty('--tom',TEMA?D.quem[p.q].cor:D.grupos[p.g].cor);b.onclick=()=>TEMA?ir(i,true):modulo(i);li.append(b);return li;}));
+ $('legenda').replaceChildren(...[...new Set(D.mods.map(m=>m.g))].map(k=>{const s=el('span'),c=el('i','','cor');c.style.background=D.grupos[k].cor;s.append(c,tr(D.grupos[k].nome));return s;}),el('div',X.legenda,'nota'));
+ if(D.semLigacoes.length)$('legenda').append(el('div',frase(X.semLigacoes,{lista:D.semLigacoes.join(', ')}),'nota'));
+ $('esfera').textContent=X.esfera;$('assinatura').lastChild.textContent=X.assinatura;$('assinatura').hidden=!D.assinatura;$('idioma').textContent=X.sigla;$('idioma').lang=L==='en'?'pt-BR':'en';
+ for(const[id,texto]of[['c',X.descricao],['antes',X.antes],['depois',X.depois],['modulo',X.escolher],['idioma',X.trocar]])$(id).setAttribute('aria-label',texto);
+ ficha();tamanho();}
+$('assinatura').firstChild.src=document.querySelector('link[rel=icon]').href;
+$('idioma').onclick=()=>{L=L==='en'?'pt-BR':'en';X=D.textos[L];rotulos();};
+
+const perto=(x,y)=>{let b=-1,d=14;for(let i=0;i<N;i++){const t=P[i].t;if(!t||(morf>.5&&t[2]<0))continue;const v=proj(P[i].v,1.03),dx=t[0]-v[0],dy=t[1]-v[1],u=Math.max(0,Math.min(1,((x-v[0])*dx+(y-v[1])*dy)/(dx*dx+dy*dy||1))),e=Math.hypot(x-v[0]-u*dx,y-v[1]-u*dy);if(e<d){d=e;b=i;}}return b;};
+const setor=(x,y)=>{const r=Math.hypot(x-cx,y-cy)/(R*zoom);if(morf>.5||r<.98||r>1.9)return-1;let a=Math.atan2(y-cy,x-cx);if(a<-Math.PI/2)a+=TAU;for(let m=0;m<M;m++)if(a>=ini[m]-.03&&a<=fim[m]+.03)return m;return-1;};
+cv.onpointerdown=e=>{arrasto={x:e.clientX,y:e.clientY,gx:girX,gy:girY,andou:false};cv.setPointerCapture(e.pointerId);};
+cv.onpointermove=e=>{if(arrasto){const dx=e.clientX-arrasto.x,dy=e.clientY-arrasto.y;if(Math.hypot(dx,dy)>5)arrasto.andou=true;if(arrasto.andou){girY=arrasto.gy+dx*.006;alvoX=girX=Math.max(-1.3,Math.min(1.3,arrasto.gx+dy*.006));ocioso=performance.now()+2500;sobre=-1;}}else sobre=e.pointerType==='mouse'?perto(e.clientX,e.clientY):-1;};
+cv.onpointerup=e=>{if(arrasto&&!arrasto.andou){const i=perto(e.clientX,e.clientY),m=i>=0?D.files[i][1]:setor(e.clientX,e.clientY);modulo(m===sel?-1:m);}arrasto=null;};
+cv.onpointerleave=()=>sobre=-1;
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(2.6,zoom*Math.exp(-e.deltaY*.001)));},{passive:false});
+document.onkeydown=e=>{if(e.key==='Escape')modulo(-1);};
+
+let ant=performance.now();
+function quadro(t){const dt=Math.min((t-ant)/1000,.05);ant=t;morf+=(alvoMorf-morf)*Math.min(1,dt*4);
+ if(!arrasto&&t>ocioso&&!calmo){if(alvoMorf)girY+=dt*.16;else{girY=Math.atan2(Math.sin(girY),Math.cos(girY));girY+=(Math.sin(t*.00035)*.32-girY)*dt*2;alvoX=Math.sin(t*.00027)*.16;}}
+ girX+=(alvoX-girX)*Math.min(1,dt*2);
+ if(!TEMA){if(tocando&&(prog+=dt/4.5)>=1){prog=0;sel=(sel+1)%M;ficha();}}
+ else if(sel<0){if(prog<1)prog=Math.min(1,prog+dt/3.4);else if(tocando)ir(passo+1);}
+ desenhar();requestAnimationFrame(quadro);}
+rotulos();requestAnimationFrame(quadro);
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "titulo": { "pt-BR": "Arquitetura: Clínica One", "en": "Architecture: Clínica One" },
+  "grupos": {
+    "telas": { "nome": { "pt-BR": "Telas", "en": "Screens" }, "cor": "#78b8f0" },
+    "servidor": { "nome": { "pt-BR": "Servidor", "en": "Server" }, "cor": "#6fe3b4" },
+    "regras": { "nome": { "pt-BR": "Regras de negócio", "en": "Business rules" }, "cor": "#a48ee8" },
+    "dados": { "nome": { "pt-BR": "Dados", "en": "Data" }, "cor": "#f2ab4b" },
+    "testes": { "nome": { "pt-BR": "Testes", "en": "Tests" }, "cor": "#e58aa5" },
+    "apoio": { "nome": { "pt-BR": "Ferramentas", "en": "Tools" }, "cor": "#9fb0c4" }
+  },
+  "modulos": [
+    { "nome": { "pt-BR": "Páginas", "en": "Pages" }, "grupo": "telas", "caminhos": ["web/src/pages"] },
+    { "nome": { "pt-BR": "Base da tela", "en": "Client base" }, "grupo": "telas", "caminhos": ["web/src"] },
+    { "nome": { "pt-BR": "Rotas", "en": "Routes" }, "grupo": "servidor", "caminhos": ["src/server/routes"] },
+    { "nome": { "pt-BR": "Servidor", "en": "Server" }, "grupo": "servidor", "caminhos": ["src/server"] },
+    { "nome": { "pt-BR": "Acesso", "en": "Authentication" }, "grupo": "servidor", "caminhos": ["src/server/auth"] },
+    { "nome": { "pt-BR": "Tarefas de fundo", "en": "Background jobs" }, "grupo": "servidor", "caminhos": ["src/worker"] },
+    { "nome": { "pt-BR": "Módulos da clínica", "en": "Clinic modules" }, "grupo": "regras", "caminhos": ["src/modules"] },
+    { "nome": { "pt-BR": "Integrações", "en": "Integrations" }, "grupo": "regras", "caminhos": ["src/integrations"] },
+    { "nome": { "pt-BR": "Banco de dados", "en": "Database" }, "grupo": "dados", "caminhos": ["src/db"] },
+    { "nome": { "pt-BR": "Migrações", "en": "Migrations" }, "grupo": "dados", "caminhos": ["migrations"] },
+    { "nome": { "pt-BR": "Testes", "en": "Tests" }, "grupo": "testes", "caminhos": ["tests"] },
+    { "nome": { "pt-BR": "Operação", "en": "Operations" }, "grupo": "apoio", "caminhos": ["src/ops", "scripts", "vite.config.ts", "vitest.config.ts"] }
+  ]
+}
